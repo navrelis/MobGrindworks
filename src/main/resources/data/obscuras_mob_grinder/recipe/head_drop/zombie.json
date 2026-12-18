@@ -1,0 +1,8 @@
+{
+  "type": "obscuras_mob_grinder:head_drop",
+  "entity": "minecraft:zombie",
+  "result": {
+    "count": 1,
+    "id": "minecraft:zombie_head"
+  }
+}

@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.navrelis.obscurasmobgrinder.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"LivingEntityDropLootMixin",
+		"ZombieReinforcementMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

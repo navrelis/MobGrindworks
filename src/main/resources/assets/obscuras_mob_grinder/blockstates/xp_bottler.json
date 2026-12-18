@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"facing=north": { "model": "obscuras_mob_grinder:block/xp_bottler" },
+		"facing=east": { "model": "obscuras_mob_grinder:block/xp_bottler", "y": 90 },
+		"facing=south": { "model": "obscuras_mob_grinder:block/xp_bottler", "y": 180 },
+		"facing=west": { "model": "obscuras_mob_grinder:block/xp_bottler", "y": 270 }
+	}
+}

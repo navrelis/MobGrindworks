@@ -1,0 +1,30 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"DGD",
+		"IRI",
+		"SSS"
+	],
+	"key": {
+		"D": {
+			"tag": "c:gems/diamond"
+		},
+		"G": {
+			"item": "minecraft:grindstone"
+		},
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"R": {
+			"tag": "c:storage_blocks/redstone"
+		},
+		"S": {
+			"item": "minecraft:smooth_stone"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:mob_grindwheel",
+		"count": 1
+	}
+}

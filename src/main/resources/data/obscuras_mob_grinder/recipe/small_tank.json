@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"GCG",
+		"G G",
+		"GCG"
+	],
+	"key": {
+		"G": {
+			"tag": "c:glass_blocks"
+		},
+		"C": {
+			"tag": "c:ingots/copper"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:small_tank",
+		"count": 1
+	}
+}

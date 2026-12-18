@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+.idea/
+*.iml
+out/
+bin/
+.vscode/
+*.log
+tools/textures/_vanilla_ref/
+tools/textures/_preview/
+__pycache__/

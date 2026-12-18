@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"FIF",
+		"IXI",
+		"FIF"
+	],
+	"key": {
+		"F": {
+			"item": "minecraft:flint"
+		},
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"X": {
+			"item": "minecraft:blaze_powder"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:grindwheel_fire_aspect_upgrade",
+		"count": 1
+	}
+}

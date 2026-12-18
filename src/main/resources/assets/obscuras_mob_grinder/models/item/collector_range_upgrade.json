@@ -1,0 +1,4 @@
+{
+	"parent": "minecraft:item/generated",
+	"textures": { "layer0": "obscuras_mob_grinder:item/collector_range_upgrade" }
+}

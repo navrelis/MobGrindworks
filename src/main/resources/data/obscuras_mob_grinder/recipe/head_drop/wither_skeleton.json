@@ -1,0 +1,8 @@
+{
+  "type": "obscuras_mob_grinder:head_drop",
+  "entity": "minecraft:wither_skeleton",
+  "result": {
+    "count": 1,
+    "id": "minecraft:wither_skeleton_skull"
+  }
+}

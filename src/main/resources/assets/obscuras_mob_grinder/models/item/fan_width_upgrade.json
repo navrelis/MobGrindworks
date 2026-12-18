@@ -1,0 +1,1 @@
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "obscuras_mob_grinder:item/fan_width_upgrade" } }

@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"facing=north": { "model": "obscuras_mob_grinder:block/elevator_belt" },
+		"facing=east": { "model": "obscuras_mob_grinder:block/elevator_belt", "y": 90 },
+		"facing=south": { "model": "obscuras_mob_grinder:block/elevator_belt", "y": 180 },
+		"facing=west": { "model": "obscuras_mob_grinder:block/elevator_belt", "y": 270 }
+	}
+}

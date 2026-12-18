@@ -1,0 +1,12 @@
+accessWidener v2 named
+
+# Falling XP orb and collector: an orb's value and merge count.
+accessible	field	net/minecraft/world/entity/ExperienceOrb	value	I
+accessible	field	net/minecraft/world/entity/ExperienceOrb	count	I
+
+# Grindwheel fake player: apply the held blade's attributes and reset the attack cooldown.
+accessible	method	net/minecraft/world/entity/LivingEntity	detectEquipmentUpdates	()V
+accessible	field	net/minecraft/world/entity/LivingEntity	attackStrengthTicker	I
+
+# Falling XP orb: vanilla mending repair.
+accessible	method	net/minecraft/world/entity/ExperienceOrb	repairPlayerItems	(Lnet/minecraft/server/level/ServerPlayer;I)I

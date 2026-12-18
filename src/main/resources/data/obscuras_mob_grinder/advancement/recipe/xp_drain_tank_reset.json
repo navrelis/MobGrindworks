@@ -1,0 +1,32 @@
+{
+	"parent": "minecraft:recipes/root",
+	"criteria": {
+		"has_ingredient": {
+			"conditions": {
+				"items": [
+					{
+						"items": "obscuras_mob_grinder:xp_drain_tank"
+					}
+				]
+			},
+			"trigger": "minecraft:inventory_changed"
+		},
+		"has_the_recipe": {
+			"conditions": {
+				"recipe": "obscuras_mob_grinder:xp_drain_tank_reset"
+			},
+			"trigger": "minecraft:recipe_unlocked"
+		}
+	},
+	"requirements": [
+		[
+			"has_the_recipe",
+			"has_ingredient"
+		]
+	],
+	"rewards": {
+		"recipes": [
+			"obscuras_mob_grinder:xp_drain_tank_reset"
+		]
+	}
+}

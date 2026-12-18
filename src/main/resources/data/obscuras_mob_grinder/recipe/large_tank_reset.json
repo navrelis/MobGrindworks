@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		{
+			"item": "obscuras_mob_grinder:large_tank"
+		}
+	],
+	"result": {
+		"id": "obscuras_mob_grinder:large_tank",
+		"count": 1
+	}
+}

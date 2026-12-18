@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"BEB",
+		"AHA",
+		"BEB"
+	],
+	"key": {
+		"B": {
+			"item": "minecraft:iron_bars"
+		},
+		"E": {
+			"item": "minecraft:ender_pearl"
+		},
+		"A": {
+			"tag": "c:gems/amethyst"
+		},
+		"H": {
+			"item": "minecraft:hopper"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:vacuum_collector",
+		"count": 1
+	}
+}

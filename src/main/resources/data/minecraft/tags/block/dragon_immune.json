@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "obscuras_mob_grinder:mob_grindwheel",
+    "obscuras_mob_grinder:mob_fan",
+    "obscuras_mob_grinder:vacuum_collector",
+    "obscuras_mob_grinder:iron_spikes",
+    "obscuras_mob_grinder:entity_conveyor_belt",
+    "obscuras_mob_grinder:elevator_belt",
+    "obscuras_mob_grinder:small_tank",
+    "obscuras_mob_grinder:large_tank",
+    "obscuras_mob_grinder:xp_drain_tank",
+    "obscuras_mob_grinder:xp_tap",
+    "obscuras_mob_grinder:xp_bottler",
+    "obscuras_mob_grinder:xp_fluid"
+  ]
+}

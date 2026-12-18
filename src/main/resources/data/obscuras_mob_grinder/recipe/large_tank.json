@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"TCT",
+		"CBC",
+		"TCT"
+	],
+	"key": {
+		"T": {
+			"item": "obscuras_mob_grinder:small_tank"
+		},
+		"C": {
+			"tag": "c:ingots/copper"
+		},
+		"B": {
+			"tag": "c:storage_blocks/iron"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:large_tank",
+		"count": 1
+	}
+}

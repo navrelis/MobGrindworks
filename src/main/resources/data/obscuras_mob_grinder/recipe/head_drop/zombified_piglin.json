@@ -1,0 +1,8 @@
+{
+  "type": "obscuras_mob_grinder:head_drop",
+  "entity": "minecraft:zombified_piglin",
+  "result": {
+    "count": 1,
+    "id": "minecraft:piglin_head"
+  }
+}

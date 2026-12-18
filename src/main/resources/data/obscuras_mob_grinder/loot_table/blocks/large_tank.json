@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [{ "condition": "minecraft:survives_explosion" }],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [{ "function": "minecraft:copy_components", "source": "block_entity", "include": ["obscuras_mob_grinder:tank_contents"] }],
+          "name": "obscuras_mob_grinder:large_tank"
+        }
+      ]
+    }
+  ]
+}

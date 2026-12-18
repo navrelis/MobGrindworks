@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "obscuras_mob_grinder",
+	"version": "${version}",
+	"name": "Mob Grindworks",
+	"description": "Compact, automatic mob farms: a redstone Mob Grindwheel whose kills give player-only loot, mob fans, conveyor belts, spikes, an item & XP Vacuum Collector, liquid XP with tanks, taps and drains.",
+	"authors": [
+		"Navrelis"
+	],
+	"license": "All rights reserved",
+	"icon": "assets/obscuras_mob_grinder/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.navrelis.obscurasmobgrinder.MobGrindworks"
+		],
+		"client": [
+			"com.navrelis.obscurasmobgrinder.client.MobGrindworksClient"
+		],
+		"jei_mod_plugin": [
+			"com.navrelis.obscurasmobgrinder.client.compat.GrindworksJeiPlugin"
+		],
+		"emi": [
+			"com.navrelis.obscurasmobgrinder.client.compat.GrindworksEmiPlugin"
+		],
+		"rei_client": [
+			"com.navrelis.obscurasmobgrinder.client.compat.GrindworksReiPlugin"
+		]
+	},
+	"accessWidener": "obscuras_mob_grinder.accesswidener",
+	"mixins": [
+		"obscuras_mob_grinder.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": ">=0.116.17"
+	}
+}

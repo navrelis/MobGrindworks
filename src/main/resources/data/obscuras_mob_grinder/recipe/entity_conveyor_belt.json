@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"KKK",
+		"ISI",
+		"KKK"
+	],
+	"key": {
+		"K": {
+			"item": "minecraft:dried_kelp"
+		},
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"S": {
+			"item": "minecraft:slime_ball"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:entity_conveyor_belt",
+		"count": 6
+	}
+}

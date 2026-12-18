@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"FIF",
+		"IXI",
+		"FIF"
+	],
+	"key": {
+		"F": {
+			"item": "minecraft:flint"
+		},
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"X": {
+			"tag": "c:gems/quartz"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:grindwheel_sharpness_upgrade",
+		"count": 1
+	}
+}

@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		{
+			"item": "obscuras_mob_grinder:elevator_belt"
+		}
+	],
+	"result": {
+		"id": "obscuras_mob_grinder:entity_conveyor_belt",
+		"count": 1
+	}
+}

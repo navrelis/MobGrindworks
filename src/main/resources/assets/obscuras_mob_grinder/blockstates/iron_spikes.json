@@ -1,0 +1,10 @@
+{
+	"variants": {
+		"facing=up": { "model": "obscuras_mob_grinder:block/iron_spikes" },
+		"facing=down": { "model": "obscuras_mob_grinder:block/iron_spikes", "x": 180 },
+		"facing=north": { "model": "obscuras_mob_grinder:block/iron_spikes", "x": 90 },
+		"facing=south": { "model": "obscuras_mob_grinder:block/iron_spikes", "x": 90, "y": 180 },
+		"facing=east": { "model": "obscuras_mob_grinder:block/iron_spikes", "x": 90, "y": 90 },
+		"facing=west": { "model": "obscuras_mob_grinder:block/iron_spikes", "x": 90, "y": 270 }
+	}
+}

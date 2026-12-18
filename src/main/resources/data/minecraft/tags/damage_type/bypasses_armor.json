@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "obscuras_mob_grinder:iron_spikes",
+      "required": false
+    }
+  ]
+}

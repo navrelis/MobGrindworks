@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"IBI",
+		"BPB",
+		"IRI"
+	],
+	"key": {
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"B": {
+			"item": "minecraft:iron_bars"
+		},
+		"P": {
+			"item": "minecraft:piston"
+		},
+		"R": {
+			"tag": "c:dusts/redstone"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:mob_fan",
+		"count": 1
+	}
+}

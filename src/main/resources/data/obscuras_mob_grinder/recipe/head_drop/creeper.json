@@ -1,0 +1,8 @@
+{
+  "type": "obscuras_mob_grinder:head_drop",
+  "entity": "minecraft:creeper",
+  "result": {
+    "count": 1,
+    "id": "minecraft:creeper_head"
+  }
+}

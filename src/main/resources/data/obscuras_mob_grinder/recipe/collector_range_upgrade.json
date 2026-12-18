@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"AGA",
+		"GEG",
+		"AGA"
+	],
+	"key": {
+		"A": {
+			"tag": "c:gems/amethyst"
+		},
+		"G": {
+			"tag": "c:ingots/gold"
+		},
+		"E": {
+			"item": "minecraft:ender_eye"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:collector_range_upgrade",
+		"count": 1
+	}
+}

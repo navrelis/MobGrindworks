@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"FIF",
+		"IXI",
+		"FIF"
+	],
+	"key": {
+		"F": {
+			"item": "minecraft:flint"
+		},
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"X": {
+			"item": "minecraft:fermented_spider_eye"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:grindwheel_arthropods_upgrade",
+		"count": 1
+	}
+}

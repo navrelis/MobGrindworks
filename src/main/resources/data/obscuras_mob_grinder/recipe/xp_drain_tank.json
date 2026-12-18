@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		" X ",
+		"DTD",
+		" R "
+	],
+	"key": {
+		"X": {
+			"item": "minecraft:iron_trapdoor"
+		},
+		"D": {
+			"tag": "c:gems/diamond"
+		},
+		"T": {
+			"item": "obscuras_mob_grinder:small_tank"
+		},
+		"R": {
+			"tag": "c:storage_blocks/redstone"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:xp_drain_tank",
+		"count": 1
+	}
+}

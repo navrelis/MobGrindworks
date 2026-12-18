@@ -1,0 +1,30 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"CGC",
+		"BTB",
+		"CHC"
+	],
+	"key": {
+		"C": {
+			"tag": "c:ingots/copper"
+		},
+		"G": {
+			"item": "minecraft:glass_pane"
+		},
+		"B": {
+			"item": "minecraft:glass_bottle"
+		},
+		"T": {
+			"item": "obscuras_mob_grinder:small_tank"
+		},
+		"H": {
+			"item": "minecraft:hopper"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:xp_bottler",
+		"count": 1
+	}
+}

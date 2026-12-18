@@ -1,0 +1,24 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"FIF",
+		"IXI",
+		"FIF"
+	],
+	"key": {
+		"F": {
+			"item": "minecraft:flint"
+		},
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"X": {
+			"item": "minecraft:bone_block"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:grindwheel_smite_upgrade",
+		"count": 1
+	}
+}

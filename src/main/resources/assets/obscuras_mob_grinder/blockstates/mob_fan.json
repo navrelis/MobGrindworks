@@ -1,0 +1,16 @@
+{
+	"variants": {
+		"facing=north,powered=false": { "model": "obscuras_mob_grinder:block/mob_fan" },
+		"facing=north,powered=true": { "model": "obscuras_mob_grinder:block/mob_fan_on" },
+		"facing=east,powered=false": { "model": "obscuras_mob_grinder:block/mob_fan", "y": 90 },
+		"facing=east,powered=true": { "model": "obscuras_mob_grinder:block/mob_fan_on", "y": 90 },
+		"facing=south,powered=false": { "model": "obscuras_mob_grinder:block/mob_fan", "y": 180 },
+		"facing=south,powered=true": { "model": "obscuras_mob_grinder:block/mob_fan_on", "y": 180 },
+		"facing=west,powered=false": { "model": "obscuras_mob_grinder:block/mob_fan", "y": 270 },
+		"facing=west,powered=true": { "model": "obscuras_mob_grinder:block/mob_fan_on", "y": 270 },
+		"facing=up,powered=false": { "model": "obscuras_mob_grinder:block/mob_fan", "x": 270 },
+		"facing=up,powered=true": { "model": "obscuras_mob_grinder:block/mob_fan_on", "x": 270 },
+		"facing=down,powered=false": { "model": "obscuras_mob_grinder:block/mob_fan", "x": 90 },
+		"facing=down,powered=true": { "model": "obscuras_mob_grinder:block/mob_fan_on", "x": 90 }
+	}
+}

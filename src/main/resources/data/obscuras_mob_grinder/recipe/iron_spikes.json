@@ -1,0 +1,21 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"III",
+		"III",
+		"SSS"
+	],
+	"key": {
+		"I": {
+			"tag": "c:ingots/iron"
+		},
+		"S": {
+			"item": "minecraft:smooth_stone_slab"
+		}
+	},
+	"result": {
+		"id": "obscuras_mob_grinder:iron_spikes",
+		"count": 1
+	}
+}

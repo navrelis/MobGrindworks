@@ -1,0 +1,13 @@
+# Decisions
+- Code is organised by feature (`grindwheel`, `fan`, `collector`, `belt`, `spikes`, `tank`, `xp`, `bottler`, `machine`, `network`, `config`, `registry`), with one GameTest class per feature.
+- Grindwheel targets: Everything, Spare Pets (not players, owned animals, villagers, traders, named mobs, armor stands), Monsters Only (vanilla `Enemy`, not named). New ones and data without the key start on Spare Pets.
+- Collector filter: 9 ghost slots in a side panel, matched by item only, mode Block (default) or Allow; an empty filter picks up everything. It limits picked-up items only, not XP and not pipes.
+- A broken collector keeps its stored fluid in `tank_contents`; empty ones drop without the component, so they stack with crafted ones.
+- Comparators read tanks by fill level and the collector by the fuller of XP tank and item buffer.
+- XP Fluid does nothing to players on Peaceful: hunger refills there by itself, which would make endless free XP.
+- XP Bottler (`xp_bottler`): takes XP from tanks beside it, 1 bottle per 10 XP, stopped by redstone, accepts but never gives out fluid.
+- Elevator Belt (`elevator_belt`): an upright belt panel that lifts what touches it over the top onto the block behind; sneaking entities are ignored, as on the belt. It also pushes entities standing on its top edge backwards (`stepOn`).
+- The XP Tap attaches only to a storage that supports extraction (`XpTapBlock.canSurvive`).
+- Fan and belt keep `canOcclude` (the fan's blow-through mode stops at them). The belt has an empty `getOcclusionShape`; the fan occludes with its back plate only, with `useShapeForLightOcclusion`.
+- Logo and icon come from `tools/textures/make_logo.py`, which needs the ringglow skill folder.
+- Game lock shared with the other projects: a `F:/Coding/.knowledge/game.lock` line starting with `e2e ` or `e2e-lan ` counts as shared. Our Director clients write only `F:/Coding/.knowledge/game.shared-MobGrindworks.lock` (project, time, pid), then check `game.lock` again; start only if it is missing or such a line, and 12 GB RAM are free; one client at a time. A run that needs the PC alone takes `game.lock`, only when it and every `game.shared-*.lock` are gone.

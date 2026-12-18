@@ -1,0 +1,16 @@
+{
+	"variants": {
+		"facing=up,powered=false": { "model": "obscuras_mob_grinder:block/mob_grindwheel" },
+		"facing=up,powered=true": { "model": "obscuras_mob_grinder:block/mob_grindwheel" },
+		"facing=down,powered=false": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 180 },
+		"facing=down,powered=true": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 180 },
+		"facing=north,powered=false": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90 },
+		"facing=north,powered=true": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90 },
+		"facing=south,powered=false": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90, "y": 180 },
+		"facing=south,powered=true": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90, "y": 180 },
+		"facing=east,powered=false": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90, "y": 90 },
+		"facing=east,powered=true": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90, "y": 90 },
+		"facing=west,powered=false": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90, "y": 270 },
+		"facing=west,powered=true": { "model": "obscuras_mob_grinder:block/mob_grindwheel", "x": 90, "y": 270 }
+	}
+}
